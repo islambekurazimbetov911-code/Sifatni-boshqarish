@@ -1,0 +1,1 @@
+# Sifatni-boshqarish
